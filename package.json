@@ -1,0 +1,11 @@
+{
+  "name": "vg-wear-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loja virtual VG WEAR com carrinho, painel administrativo e integração preparada para Mercado Pago",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=22.13.0" }
+}
