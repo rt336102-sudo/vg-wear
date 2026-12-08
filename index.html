@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0b"><meta name="description" content="VG WEAR — moda masculina com presença e estilo.">
+<title>VG WEAR | Moda Masculina</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="announcement" id="announcement">MODA MASCULINA • ESTILO EM CADA DETALHE</div>
+<header class="site-header">
+  <a class="brand" href="/"><span class="brand-mark">VG</span><span>VG <b>WEAR</b><small>MODA MASCULINA</small></span></a>
+  <nav><a href="#produtos">Produtos</a><a href="#sobre">A marca</a><a href="#contato">Contato</a></nav>
+  <button class="cart-button" id="openCart" aria-label="Abrir carrinho">Sacola <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero" id="hero">
+  <div class="hero-copy"><p class="eyebrow">NOVA COLEÇÃO • VG WEAR</p><h1 id="heroTitle">Seu estilo.<br><em>Suas regras.</em></h1><p id="heroSubtitle">Peças selecionadas para quem não abre mão de presença.</p><a class="button gold-button" href="#produtos">VER COLEÇÃO <span>↗</span></a></div>
+  <div class="hero-art"><div class="hero-circle"></div><div class="hero-vg">VG</div><div class="hero-caption">ESTILO É ATITUDE.</div></div>
+</section>
+<section class="trust-strip"><span>✦ QUALIDADE SELECIONADA</span><span>✦ ATENDIMENTO DIRETO</span><span>✦ ESTILO SEM COMPLICAÇÃO</span></section>
+<section class="products-section" id="produtos"><div class="section-heading"><div><p class="eyebrow">ESCOLHA SEU PRÓXIMO LOOK</p><h2>Peças em <em>destaque</em></h2></div><div class="filters" id="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Camisetas">Camisetas</button><button class="filter" data-filter="Polos">Polos</button><button class="filter" data-filter="Peruanas">Peruanas</button><button class="filter" data-filter="Conjuntos">Conjuntos</button></div></div><div id="productGrid" class="product-grid"><div class="loading">Carregando coleção...</div></div></section>
+<section class="brand-story" id="sobre"><div class="story-monogram">VG<span>.</span></div><div><p class="eyebrow">MAIS QUE ROUPA</p><h2>Vista sua <em>presença.</em></h2><p id="tagline">Estilo não se explica. Se veste.</p><p class="story-copy">A VG WEAR acredita que o estilo está nos detalhes. Escolhas versáteis, atitude e confiança para acompanhar seu ritmo.</p></div></section>
+<section class="contact-band" id="contato"><div><p class="eyebrow">FICOU COM DÚVIDA?</p><h2>Vamos encontrar seu <em>look.</em></h2><p>Chame a gente e tire suas dúvidas sobre tamanhos, disponibilidade e entrega.</p></div><a class="button gold-button" id="contactButton" href="#">FALAR NO WHATSAPP ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">VG</span><span>VG <b>WEAR</b><small>MODA MASCULINA</small></span></a><p>© <span id="year"></span> VG WEAR. Todos os direitos reservados.</p><div class="social-links" id="socialLinks"></div></footer>
+<div class="overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras"><div class="drawer-head"><div><p class="eyebrow">SUA SELEÇÃO</p><h2>Sacola <em>de compras</em></h2></div><button id="closeCart" class="close-button" aria-label="Fechar">×</button></div><div id="cartItems" class="cart-items"><p class="empty">Sua sacola está vazia.</p></div><div class="cart-bottom"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div><p class="shipping-note" id="shippingText">Frete a combinar pelo WhatsApp</p><button class="button gold-button full" id="checkoutButton">FINALIZAR PEDIDO</button><button class="text-button full" id="mpButton">PAGAR ONLINE</button><p class="fine-print">O frete será confirmado antes da conclusão do pedido.</p></div></aside>
+<div class="modal-backdrop" id="checkoutModal"><div class="checkout-modal"><button class="close-button modal-close" id="closeCheckout">×</button><p class="eyebrow">SÓ MAIS UM PASSO</p><h2>Seus <em>dados</em></h2><p class="modal-intro">Preencha para enviar seu pedido com segurança.</p><form id="checkoutForm"><label>Nome completo<input name="name" required maxlength="120" autocomplete="name"></label><label>WhatsApp / telefone<input name="phone" required maxlength="30" autocomplete="tel"></label><label>E-mail (opcional)<input name="email" type="email" maxlength="200" autocomplete="email"></label><label>Endereço (opcional)<input name="address" maxlength="300" autocomplete="street-address"></label><button class="button gold-button full" type="submit" id="submitOrder">CONFIRMAR PEDIDO</button><p id="checkoutError" class="error"></p></form></div></div>
+<div class="toast" id="toast" role="status"></div><script src="/app.js"></script>
+</body></html>
